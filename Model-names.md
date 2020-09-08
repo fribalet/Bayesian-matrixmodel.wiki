@@ -27,3 +27,17 @@
 | `m5`          | m<sub>bmn</sub>  |
 | `m12`         | m<sub>smg</sub>  |
 | `m14`         | m<sub>slg</sub>  |
+
+### small modification "growth-division-respiration subscript" scheme
+
+**idea:** A small extension to the scheme above, where net growth/respiration is marked by an extra symbol in the subscript. This generalizes better from the core models to some of the other models we may have in the appendix (`m6` and `m8` have net growth/respiration and also size-dependent respiration).
+
+Below a "-" now indicates net growth/respiration
+
+| working title | proposed name     |
+|-----------    |---------------    |
+| `m2`          | m<sub>bmx</sub>   |
+| `m4`          | m<sub>bmb</sub>   |
+| `m5`          | m<sub>bmb-</sub>  |
+| `m12`         | m<sub>smb</sub>   |
+| `m14`         | m<sub>slb</sub>   |
