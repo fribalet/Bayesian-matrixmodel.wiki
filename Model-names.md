@@ -29,14 +29,14 @@
 | `m14`         | m<sub>slg</sub>  |  |
 | **non-core**  |                  |  |
 | `m1`          | m<sub>bfx</sub>  | requires new letter, using **f** for free delta/division |
-| `m3`         | m<sub>smg</sub>  |  |
+| `m3`         | m<sub>smx</sub>  |  |
 | `m6`         | m<sub>smr</sub>  | requires new letter, using **r** for net *and* size-dependent |
 | `m7`         | m<sub>sms</sub>  | requires new letter, using **s** for size-dependent respiration |
 | `m8`         | m<sub>slr</sub>  |  |
 | `m9`         | m<sub>sls</sub>  |  |
 | `m10`         | m<sub>bln</sub>  |  |
-| `m11`         | m<sub>sln</sub>  |  |
-| `m13`         | m<sub>slg</sub>  |  |
+| `m11`         | m<sub>smn</sub>  |  |
+| `m13`         | m<sub>sln</sub>  |  |
 
 ### small modification "growth-division-respiration subscript" scheme
 
@@ -44,10 +44,20 @@
 
 Below a "-" now indicates net growth/respiration
 
-| working title | proposed name     |
-|-----------    |---------------    |
-| `m2`          | m<sub>bmx</sub>   |
-| `m4`          | m<sub>bmb</sub>   |
-| `m5`          | m<sub>bmb-</sub>  |
-| `m12`         | m<sub>smb</sub>   |
-| `m14`         | m<sub>slb</sub>   |
+| working title | proposed name     | note |
+|-----------    |---------------    |------|
+| `m2`          | m<sub>bmx</sub>   |  |
+| `m4`          | m<sub>bmb</sub>   |  |
+| `m5`          | m<sub>bmb-</sub>  |  |
+| `m12`         | m<sub>smb</sub>   |  |
+| `m14`         | m<sub>slb</sub>   |  |
+| **non-core**  |                  |  |
+| `m1`          | m<sub>bfx</sub>  | requires new letter, using **f** for free delta/division |
+| `m3`         | m<sub>smx</sub>  |  |
+| `m6`         | m<sub>sms-</sub>  | requires new letter, using **s** for size-dependent respiration |
+| `m7`         | m<sub>sms</sub>  |  |
+| `m8`         | m<sub>sls-</sub>  |  |
+| `m9`         | m<sub>sls</sub>  |  |
+| `m10`         | m<sub>blb-</sub>  |  |
+| `m11`         | m<sub>smb-</sub>  |  |
+| `m13`         | m<sub>slb-</sub>  |  |
