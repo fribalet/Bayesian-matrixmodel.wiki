@@ -20,13 +20,23 @@
 
 >looks good to me... maybe just differentiate the two b's? For respiration the letters could be: **x** (none), **g**(ross), **n**(et growth/respiration)? So we'd have:
 
-| working title | proposed name    |
-|-----------    |---------------   |
-| `m2`          | m<sub>bmx</sub>  |
-| `m4`          | m<sub>bmg</sub>  |
-| `m5`          | m<sub>bmn</sub>  |
-| `m12`         | m<sub>smg</sub>  |
-| `m14`         | m<sub>slg</sub>  |
+| working title | proposed name    | note |
+|-----------    |---------------   |------|
+| `m2`          | m<sub>bmx</sub>  |  |
+| `m4`          | m<sub>bmg</sub>  |  |
+| `m5`          | m<sub>bmn</sub>  |  |
+| `m12`         | m<sub>smg</sub>  |  |
+| `m14`         | m<sub>slg</sub>  |  |
+| **non-core**  |                  |  |
+| `m1`          | m<sub>bfx</sub>  | requires new letter, using **f** for free delta/division |
+| `m3`         | m<sub>smg</sub>  |  |
+| `m6`         | m<sub>smr</sub>  | requires new letter, using **r** for net *and* size-dependent |
+| `m7`         | m<sub>sms</sub>  | requires new letter, using **s** for size-dependent respiration |
+| `m8`         | m<sub>slr</sub>  |  |
+| `m9`         | m<sub>sls</sub>  |  |
+| `m10`         | m<sub>bln</sub>  |  |
+| `m11`         | m<sub>sln</sub>  |  |
+| `m13`         | m<sub>slg</sub>  |  |
 
 ### small modification "growth-division-respiration subscript" scheme
 
